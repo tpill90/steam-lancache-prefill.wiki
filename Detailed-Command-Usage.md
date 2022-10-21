@@ -16,7 +16,7 @@ Deletes temporary cache files stored in the `/Cache` directory.
 These files are cached in order to dramatically speed up future `prefill` runs (in some cases 3X faster),
 however in some cases this disk cache can potentially take up a non-trivial amount of storage (~1gb).  
 
-<img src="images/Clear-Cache.png" width="630" alt="Clear cache command">
+<img src="images/Clear-Cache.png" width="630" alt="Clear cache command"/>
 
 These cache files will also build up over time, as newer versions of games are released, leaving unused cache data behind that will never be used again.
 
