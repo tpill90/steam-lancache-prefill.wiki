@@ -1,14 +1,13 @@
-# Install guide for Linux beginners
 
 This small guide is written to help beginners to Linux download SteamPrefill on their lancache caching server. 
 
-## **Prerequisites:** 
+# **Prerequisites:** 
 
 - `curl`
 - `jq`
 - `unzip`
 
-### Checking for prerequisites
+## Checking for prerequisites
 
 Prior to installing **SteamPrefill** we will need to make sure that required dependencies are already installed on our system.
 
@@ -23,10 +22,17 @@ However if the application is not installed, then the output will specify that t
 
 In addition to `curl`, run the previous commands with `jq` and `unzip` as well, noting down which ones are not installed.  We will install any missing applications in the next step.
 
-### Installing missing prerequisites
+## Installing missing prerequisites
 
-Debian, ubuntu - `apt-get install curl jq unzip`
+Debian, ubuntu 
+
+```bash
+apt-get update
+apt-get install <app>
+```
+
 red hat, centos - yum
+`yum install <app>`
 
 These can be downloaded using `apt-get [name of package]` , ie. `apt-get curl`
 
