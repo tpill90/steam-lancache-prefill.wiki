@@ -1,7 +1,7 @@
 
 This small guide is written to help beginners to Linux download SteamPrefill on their lancache caching server. 
 
-# Installing Prerequisites
+## Installing Prerequisites
 
 Prior to installing **SteamPrefill** we will need to make sure that `curl`, `jq`, and `unzip` are already installed on our system.
 Depending on your machine's configuration, this software may or may not already be installed.  Regardless, the following steps
@@ -20,12 +20,27 @@ apt-get update
 apt-get install curl jq unzip -y
 ```
 
-Once the install command has finished successfully, we can move on to installing **SteamPrefill**
+> **Warning**
+> You may run into a "permission denied" error when running `apt-get install`, and will need to prefix the command with `sudo`.
 
-**Commands to execute:**
-<br>(For this first command you need the link to the **raw version** of the `update.sh` script. This can be found in scripts/update.sh and then clicking the raw button in the top right)
-- `Curl -o updatePrefill.sh --location https://raw.githubusercontent.com/tpill90/steam-lancache-prefill/master/scripts/update.sh`
-- `chmod +x updatePrefill.sh`
-- ./updatePrefill.sh
+Once the install command has finished successfully, we can move on to installing **SteamPrefill**.
 
-SteamPrefill is now installed on your machine, don't forget to run `chmod +x ./SteamPrefill` to give execution permissions. After this you can run SteamPrefill with the commands as shown in [Detailed command usage](https://github.com/tpill90/steam-lancache-prefill/wiki/Detailed-Command-Usage)
+## Installing SteamPrefill
+
+We will be using a script to assist with installing **SteamPrefill** for the first time.  
+This will be helpful as it will save us from running several manual steps.
+
+
+
+For this first command you need the link to the **raw version** of the `update.sh` script. This can be found in scripts/update.sh and then clicking the raw button in the top right
+- `curl -o update.sh --location https://raw.githubusercontent.com/tpill90/steam-lancache-prefill/master/scripts/update.sh`
+- `chmod +x update.sh`
+- `./update.sh`
+
+**SteamPrefill** is now installed on your machine, don't forget to run `chmod +x ./SteamPrefill` to give execution permissions. 
+
+## Next Steps
+
+If you are new to **SteamPrefill** and would like an introductory tutorial, see [Getting Started](https://github.com/tpill90/steam-lancache-prefill#getting-started)
+
+Alternatively, to see all of the features that **SteamPrefill** offers, take a look at [Detailed command usage](https://github.com/tpill90/steam-lancache-prefill/wiki/Detailed-Command-Usage)
