@@ -1,45 +1,31 @@
 
 This small guide is written to help beginners to Linux download SteamPrefill on their lancache caching server. 
 
-# **Prerequisites:** 
+# Installing Prerequisites
 
-- `curl`
-- `jq`
-- `unzip`
+Prior to installing **SteamPrefill** we will need to make sure that `curl`, `jq`, and `unzip` are already installed on our system.
+Depending on your machine's configuration, this software may or may not already be installed.  Regardless, the following steps
+will ensure that everything needed is successfully installed.  
 
-## Checking for prerequisites
+> **Note**
+> These steps assume that you are using Ubuntu/Debian.  Depending on which Linux distro you are using, you may have to use slightly different commands.
 
-Prior to installing **SteamPrefill** we will need to make sure that required dependencies are already installed on our system.
-
-To check if an application is already installed in Linux, we can use the following command `command -V <application name>`.
-For example if we run `command -V curl`, and `curl` is already installed, then the following output is expected :
-
-<img src="images/LinuxBeginnerGuide/CommandExists.png" width="420" alt="Command found"/>
-
-However if the application is not installed, then the output will specify that the application was not found.
-
-<img src="images/LinuxBeginnerGuide/CommandDoesntExist.png" width="420" alt="Command doesn't exist"/>
-
-In addition to `curl`, run the previous commands with `jq` and `unzip` as well, noting down which ones are not installed.  We will install any missing applications in the next step.
-
-## Installing missing prerequisites
-
-Debian, ubuntu 
+To run the following commands, open up a new **terminal** session, and enter the following:
 
 ```bash
+# Makes sure that the latest app versions will be installed
 apt-get update
-apt-get install <app>
+
+# Installs the required software
+apt-get install curl jq unzip -y
 ```
 
-red hat, centos - yum
-`yum install <app>`
-
-These can be downloaded using `apt-get [name of package]` , ie. `apt-get curl`
+Once the install command has finished successfully, we can move on to installing **SteamPrefill**
 
 **Commands to execute:**
 <br>(For this first command you need the link to the **raw version** of the `update.sh` script. This can be found in scripts/update.sh and then clicking the raw button in the top right)
 - `Curl -o updatePrefill.sh --location https://raw.githubusercontent.com/tpill90/steam-lancache-prefill/master/scripts/update.sh`
-- Chmod +x updatePrefill.sh
+- `chmod +x updatePrefill.sh`
 - ./updatePrefill.sh
 
 SteamPrefill is now installed on your machine, don't forget to run `chmod +x ./SteamPrefill` to give execution permissions. After this you can run SteamPrefill with the commands as shown in [Detailed command usage](https://github.com/tpill90/steam-lancache-prefill/wiki/Detailed-Command-Usage)
